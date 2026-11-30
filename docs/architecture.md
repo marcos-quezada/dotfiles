@@ -1457,8 +1457,8 @@ Two things confirmed directly, not assumed, while setting this up:
 
 Adding a new language: create `~/.config/vim/ftplugin/<filetype>.vim`
 following the guard pattern above, then register the language server
-with `g:LspAddServer` inside it -- `ftplugin/qml.vim` and
-`ftplugin/c.vim` are the reference examples.
+with `g:LspAddServer` inside it -- `ftplugin/qml.vim`, `ftplugin/c.vim`,
+and `ftplugin/rust.vim` are the reference examples.
 
 ### manual stow
 
