@@ -2,6 +2,7 @@
 
 # ── path ──────────────────────────────────────────────────────────────────────
 export PATH="$HOME/.local/bin:$HOME/.local/share/mise/shims:$PATH:/usr/local/lib/qt6/bin"
+[ -f "$HOME/.cargo/env" ] && . "$HOME/.cargo/env"
 
 # ── environment ───────────────────────────────────────────────────────────────
 export EDITOR=vim
